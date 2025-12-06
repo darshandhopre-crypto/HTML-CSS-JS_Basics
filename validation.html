@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>validation</title>
+        <script>
+            function validateForm(){ 
+            let nn=document.getElementById()
+            let name=document.getElementById("name").value.trim();
+            let email=document.getElementById("email").value.trim();
+            let pwd=document.getElementById("password").value.trim();
+            let cpwd=document.getElementById("confirmPassword").value.trim();
+            let age=document.getElementById("age").value;
+            
+
+            if(name==""){
+                alert("Name can not be empty");
+                return false;
+            }
+            if(!(email.includes("@") && email.includes("."))){
+                alert("Please enter valid email id with @ and .");
+                return false;
+            }
+            if(pwd.length < 8){
+                alert("Password must be 8 or more words");
+                return false;
+            }
+            if(pwd!==cpwd){
+                alert("password do not match with confirm password");
+                return false;
+            }
+            if(age==="" || isNaN(age)|| (age<18 && age>24)){
+                alert("Enter valid age");
+                return false;
+            }
+            alert("Form Submitted sucessfully...!");
+            return true;            
+        } 
+        </script>
+    </head>
+    <body>
+        <h2> Registration Form</h2>
+        <form onsubmit="return validateForm()">
+            <label> Name :</label>
+            <input type="text" id="name" ><br><br>
+            <label>e-mail id : </label>
+            <input type="text" id="email"><br><br>
+            <label>Password : </label>
+            <input type="password" id="password"><br><br>
+            <label>Confirm Password : </label>
+            <input type="password" id="confirmPassword"><br><br>
+            <label> Age :</label>
+            <input type="number"id="age"><br><br>
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>

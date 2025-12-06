@@ -1,0 +1,65 @@
+q) find out the largest number among 3 numbers 
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1> Largest number among three numbers</h1>
+    <script> 
+    let a=4;
+    let b=5;
+    var c=3;
+    if(a>b)
+    {
+        if(a>c){
+            document.write(a+" is largest<br>");
+        }
+        else{
+            document.write(c+" is largest<br>");
+        }
+
+
+    }
+    else{
+        if(b>c){
+            document.write(b+" is largest<br>");
+        }
+        else{
+            document.write(c+" is largest<br>");
+        }
+    }
+    if(a>b && a>c){ //we use this code because it is short 
+        document.write(a+"is largest<br>");
+    }
+    else if(b>c){
+        document.write(b+"is largest<br>");
+    }
+    else{
+        document.write(c+"is largest<br>");
+    }
+
+    </script>
+    <script>
+        let a=4;
+        let b=5;
+        var c=3;
+        d=Math.sqrt(b*b-4*a*c)
+        if(d<0){
+            document.write("roots are imaginary<br>");
+
+        }
+        else if(d==0){
+            document.write("roots are equal<br>");
+
+        }
+        else{
+            document.write("roots are real and distinct<br>");
+
+        }
+    </script>
+</body>
+</html>
+
+

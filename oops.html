@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>OOPS </title>
+</head>
+<body>
+    <h3>OOP'S in java script</h3>
+    <script>
+        student={
+            name:"keshav", //data member
+            age:19,//data member
+            course:"CSE",//data member
+
+            ShowName:function()
+            {
+                return "Rahul";
+            }           
+        };
+
+        document.writeln("My name:"+student.name);
+        document.writeln("<br>My age :"+student.age);
+        document.writeln("<br>My course:"+student.course);
+
+        document.write(student.ShowName())
+        student.age=25;
+        document.writeln("<br>My Updated age:"+student.age);
+        student.height=125;
+        document.write("<br>My height:"+student.height);
+    </script>
+
+</body>
+</html>

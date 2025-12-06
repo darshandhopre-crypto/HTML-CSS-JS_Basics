@@ -1,0 +1,44 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online Voter Registration</title>
+</head>
+<body>
+    <p><h1>Online voter registrations</h1></p>
+    <form action="welcome.html" method="post">
+        <label for="voter name">voter name:</label>
+        <input type="text" id="voter name" name="voter name" placeholder="Enter your voter name">
+       <br> <label for="phone number">phone number:</label>
+        <input type="number" id="phone number" name="phone number" placeholder="Enter your phone number">
+        <br><label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob">
+        <br><label for="age">Age</label>
+        <input type="number" id="age" name="age" >
+        <br><label for="gender">Gender</label>
+        <input type="radio" id="gender" name="gender" value="gender">
+        <label for="gender">male</label>
+        <input type="radio" id="gender" name="gender" value="gender">
+        <label for="gender">female</label>
+        <br><label for="area">Area</label>
+        <input type="checkbox" id="area" name="area" value="area">
+        <label for="area">urban</label>
+        <input type="checkbox" id="area" name="area" value="area">
+        <label for="area">rural</label>
+        <br><label for="higher studies">Higher Studies</label>
+        <select id="higher studies" name="higher studies">
+            <option>10th</option>
+            <option>10+2</option>
+            <option>ug</option>
+            <option>pg</option>
+        </select>
+        <br><label for="address">Address</label>
+        <textarea id="address" name="address" rows="1" col="2">Address</textarea>
+        <br><label for="proof">Address proof</label>
+        <input type="file" id="proof" name="proof" >
+        <br><input type="reset" value="reset">
+        <input type="submit" id="submit">
+    </form>
+</body>
+</html>
